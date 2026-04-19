@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-dim": "#d8dadc",
+            "on-primary-container": "#c4d2ff",
+            "surface-container-low": "#f2f4f6",
+            "tertiary-fixed-dim": "#ffb59b",
+            "surface-variant": "#e0e3e5",
+            "primary": "#003d9b",
+            "on-tertiary-fixed": "#380d00",
+            "on-tertiary-container": "#ffc6b2",
+            "on-surface-variant": "#434654",
+            "inverse-surface": "#2d3133",
+            "surface": "#f7f9fb",
+            "secondary-fixed-dim": "#b4c5fb",
+            "secondary": "#4c5d8d",
+            "on-secondary-fixed": "#021945",
+            "primary-fixed": "#dae2ff",
+            "surface-container-highest": "#e0e3e5",
+            "on-secondary": "#ffffff",
+            "outline": "#737685",
+            "secondary-container": "#b6c8fe",
+            "on-background": "#191c1e",
+            "tertiary-fixed": "#ffdbcf",
+            "on-surface": "#191c1e",
+            "surface-tint": "#0c56d0",
+            "on-secondary-fixed-variant": "#344573",
+            "outline-variant": "#c3c6d6",
+            "on-tertiary-fixed-variant": "#812800",
+            "on-primary-fixed-variant": "#0040a2",
+            "tertiary": "#7b2600",
+            "error": "#ba1a1a",
+            "surface-container-high": "#e6e8ea",
+            "inverse-on-surface": "#eff1f3",
+            "on-error-container": "#93000a",
+            "background": "#f7f9fb",
+            "on-secondary-container": "#415382",
+            "on-tertiary": "#ffffff",
+            "on-primary": "#ffffff",
+            "inverse-primary": "#b2c5ff",
+            "surface-bright": "#f7f9fb",
+            "surface-container-lowest": "#ffffff",
+            "primary-fixed-dim": "#b2c5ff",
+            "on-error": "#ffffff",
+            "secondary-fixed": "#dae2ff",
+            "on-primary-fixed": "#001848",
+            "primary-container": "#0052cc",
+            "tertiary-container": "#a33500",
+            "error-container": "#ffdad6",
+            "surface-container": "#eceef0"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "headline": ["Manrope"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .signature-gradient {
+      background: linear-gradient(135deg, #003d9b 0%, #0052cc 100%);
+    }
+    .glass-effect {
+      backdrop-filter: blur(40px);
+      -webkit-backdrop-filter: blur(40px);
+    }
+    .tonal-transition {
+      background: linear-gradient(to bottom, #f2f4f6 0%, transparent 100%);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body min-h-screen flex flex-col items-center">
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 backdrop-blur-2xl flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="Softly lit professional studio portrait of a man with a friendly expression and neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUhAvaQiFo_XGuyLQ-Kkn_tQpBMVOxqasO0nGXNY-ACUB6nevGWkucJKSSBL0PR_KFxyobjdY36HVC5sUDN80IeG6FfnU7vVZOo5vxTxtbwkJbgW7MpRGk8QiVTNGPqFwDqTU2DpQfTXT2McrzJ3NwySvKMzc-mxsAJdcTVR-lcIe3piwu12hkcGoNxWsMVKwhKLO4ewaPnLOgW98Ccf-jiq1cUfStpcSxMkmCG2zbxCrMZZ2YX8KtCrAG0SwzZAAJiUe95vuflWg"/>
+</div>
+<span class="font-headline font-extrabold text-blue-800 italic text-2xl tracking-tight">The Global Concierge</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-blue-50 transition-colors text-blue-700">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center justify-center w-full max-w-xl px-8 pt-24 pb-12">
+<section class="w-full text-center mb-16">
+<h1 class="font-headline font-extrabold text-4xl lg:text-5xl text-on-surface mb-4 tracking-tight">
+        Choose Your Language
+      </h1>
+<p class="font-body text-on-surface-variant text-lg lg:text-xl">
+        Select a language to continue your diplomatic journey.
+      </p>
+</section>
+<div class="grid grid-cols-1 gap-6 w-full">
+<button class="signature-gradient text-on-primary group flex items-center justify-between p-8 rounded-[2rem] shadow-[0_10px_40px_rgba(0,82,204,0.12)] transition-all duration-300 active:scale-95 text-left">
+<div class="flex flex-col gap-1">
+<span class="font-headline font-bold text-2xl tracking-tight">English</span>
+<span class="font-body text-on-primary/70 text-sm">International Standard</span>
+</div>
+<div class="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center group-hover:translate-x-1 transition-transform">
+<span class="material-symbols-outlined text-white">arrow_forward</span>
+</div>
+</button>
+<button class="bg-surface-container-lowest text-primary group flex items-center justify-between p-8 rounded-[2rem] shadow-[0_10px_30px_rgba(0,0,0,0.04)] transition-all duration-300 active:scale-95 text-left border border-outline-variant/10">
+<div class="flex flex-col gap-1">
+<span class="font-headline font-bold text-2xl tracking-tight">اردو</span>
+<span class="font-body text-on-surface-variant text-sm">National Language of Pakistan</span>
+</div>
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center group-hover:translate-x-1 transition-transform">
+<span class="material-symbols-outlined text-primary">translate</span>
+</div>
+</button>
+</div>
+<div class="mt-16 w-full grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-6 rounded-3xl flex flex-col gap-2 items-center text-center">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">language</span>
+<h3 class="font-headline font-bold text-on-surface">Global Reach</h3>
+<p class="text-xs text-on-surface-variant">Access visa services across 180+ countries instantly.</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-3xl flex flex-col gap-2 items-center text-center">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<h3 class="font-headline font-bold text-on-surface">Secure</h3>
+<p class="text-xs text-on-surface-variant">End-to-end encrypted processing for all credentials.</p>
+</div>
+</div>
+</main>
+<footer class="mt-auto w-full pb-10 flex justify-center">
+<div class="flex gap-8 text-on-surface-variant font-label text-xs uppercase tracking-widest font-semibold">
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms</a>
+<a class="hover:text-primary transition-colors" href="#">Support</a>
+</div>
+</footer>
+<div class="fixed top-0 left-0 w-full h-full -z-10 pointer-events-none opacity-40">
+<div class="absolute top-[10%] left-[10%] w-[40rem] h-[40rem] bg-primary/5 rounded-full blur-[100px]"></div>
+<div class="absolute bottom-[10%] right-[10%] w-[30rem] h-[30rem] bg-secondary-container/10 rounded-full blur-[80px]"></div>
+</div>
+</body></html>

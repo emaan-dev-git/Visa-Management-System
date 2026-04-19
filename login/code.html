@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login | The Global Concierge</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-dim": "#d8dadc",
+                      "on-primary-container": "#c4d2ff",
+                      "surface-container-low": "#f2f4f6",
+                      "tertiary-fixed-dim": "#ffb59b",
+                      "surface-variant": "#e0e3e5",
+                      "primary": "#003d9b",
+                      "on-tertiary-fixed": "#380d00",
+                      "on-tertiary-container": "#ffc6b2",
+                      "on-surface-variant": "#434654",
+                      "inverse-surface": "#2d3133",
+                      "surface": "#f7f9fb",
+                      "secondary-fixed-dim": "#b4c5fb",
+                      "secondary": "#4c5d8d",
+                      "on-secondary-fixed": "#021945",
+                      "primary-fixed": "#dae2ff",
+                      "surface-container-highest": "#e0e3e5",
+                      "on-secondary": "#ffffff",
+                      "outline": "#737685",
+                      "secondary-container": "#b6c8fe",
+                      "on-background": "#191c1e",
+                      "tertiary-fixed": "#ffdbcf",
+                      "on-surface": "#191c1e",
+                      "surface-tint": "#0c56d0",
+                      "on-secondary-fixed-variant": "#344573",
+                      "outline-variant": "#c3c6d6",
+                      "on-tertiary-fixed-variant": "#812800",
+                      "on-primary-fixed-variant": "#0040a2",
+                      "tertiary": "#7b2600",
+                      "error": "#ba1a1a",
+                      "surface-container-high": "#e6e8ea",
+                      "inverse-on-surface": "#eff1f3",
+                      "on-error-container": "#93000a",
+                      "background": "#f7f9fb",
+                      "on-secondary-container": "#415382",
+                      "on-tertiary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "inverse-primary": "#b2c5ff",
+                      "surface-bright": "#f7f9fb",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed-dim": "#b2c5ff",
+                      "on-error": "#ffffff",
+                      "secondary-fixed": "#dae2ff",
+                      "on-primary-fixed": "#001848",
+                      "primary-container": "#0052cc",
+                      "tertiary-container": "#a33500",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#eceef0"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #003d9b 0%, #0052cc 100%);
+        }
+        .ghost-border-focus:focus-within {
+            box-shadow: 0 0 0 2px rgba(0, 61, 155, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen flex items-center justify-center p-4 md:p-8">
+<main class="w-full max-w-6xl grid grid-cols-1 md:grid-cols-12 overflow-hidden bg-surface-container-low rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.05)]">
+<!-- Left Visual Section (Asymmetric Editorial Style) -->
+<div class="hidden md:flex md:col-span-5 lg:col-span-6 relative bg-primary-container overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-60" data-alt="Modern minimalist architectural details with soft blue shadows and clean white surfaces in bright daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0isyLzomC-WjXCjjRaedggNQOtRDI0i_i8X8ZDyPBsTgGcWniSIPDO4JnQXAy7Z4CUvKxA8BsQKI8zaGzfBStm41mqvCulobyhb68dDZc_KtoixoWr6VQH_B-HmYYO45ZDexpVmdbQMzyflaAbU9duca8gMIQUwt8092hcDlfZw3nbQJWMO3e8bDlfbOdRk6MGN5UpO4wqbBo5PZrKTs-rBpYjx7Q-_ADAXihlV9UOoMfjFrleOlo4uGoyk4V3JRfiwzikoCC-x0"/>
+<div class="relative z-10 flex flex-col justify-between p-12 h-full text-on-primary-container">
+<div>
+<span class="font-headline font-extrabold text-white text-3xl tracking-tight italic">The Global Concierge</span>
+</div>
+<div class="max-w-sm">
+<h2 class="font-headline font-bold text-5xl leading-tight mb-6">Experience seamless transitions.</h2>
+<p class="text-on-primary-container/80 text-lg leading-relaxed">Your digital diplomat for global mobility, visas, and high-end travel coordination.</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-1 px-1 bg-white/20 rounded-full">
+<div class="w-1/2 h-full bg-white rounded-full"></div>
+</div>
+<span class="font-label text-xs uppercase tracking-widest opacity-60">Authentication Protocol 1.0</span>
+</div>
+</div>
+</div>
+<!-- Right Form Section -->
+<div class="col-span-1 md:col-span-7 lg:col-span-6 bg-surface-container-lowest p-8 md:p-16 lg:p-24 flex flex-col justify-center">
+<div class="mb-12">
+<div class="md:hidden mb-8">
+<span class="font-headline font-extrabold text-primary text-2xl tracking-tight italic">The Global Concierge</span>
+</div>
+<h1 class="font-headline font-bold text-4xl text-on-surface mb-3 tracking-tight">Welcome Back</h1>
+<p class="text-on-surface-variant text-lg">Please enter your credentials to access your private dashboard.</p>
+</div>
+<form class="space-y-6">
+<!-- Email Field -->
+<div class="group">
+<label class="block font-label text-sm font-semibold text-on-surface-variant mb-2 ml-1" for="email">Email Address</label>
+<div class="relative flex items-center bg-surface-container-highest rounded-xl ghost-border-focus transition-all duration-200">
+<span class="material-symbols-outlined absolute left-4 text-outline" data-icon="mail">mail</span>
+<input class="w-full bg-transparent border-none py-4 pl-12 pr-4 focus:ring-0 text-on-surface placeholder:text-outline/50 font-medium" id="email" name="email" placeholder="julian.m@concierge.com" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="group">
+<div class="flex justify-between items-center mb-2 ml-1">
+<label class="block font-label text-sm font-semibold text-on-surface-variant" for="password">Password</label>
+<a class="text-primary text-xs font-bold hover:underline" href="#">Forgot password?</a>
+</div>
+<div class="relative flex items-center bg-surface-container-highest rounded-xl ghost-border-focus transition-all duration-200">
+<span class="material-symbols-outlined absolute left-4 text-outline" data-icon="lock">lock</span>
+<input class="w-full bg-transparent border-none py-4 pl-12 pr-12 focus:ring-0 text-on-surface placeholder:text-outline/50 font-medium" id="password" name="password" placeholder="••••••••••••" type="password"/>
+<button class="absolute right-4 text-outline hover:text-primary" type="button">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+<!-- Remember Me -->
+<div class="flex items-center space-x-3 ml-1 py-2">
+<input class="w-5 h-5 rounded-lg border-outline-variant text-primary focus:ring-primary/20 bg-surface" id="remember" type="checkbox"/>
+<label class="font-label text-sm text-on-surface-variant select-none" for="remember">Remember this device</label>
+</div>
+<!-- Action Buttons -->
+<div class="pt-4 space-y-6">
+<button class="w-full signature-gradient text-white font-label font-bold py-4 rounded-full shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200" type="submit">
+                        Sign In
+                    </button>
+<div class="relative py-4">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-outline-variant/30"></div>
+</div>
+<div class="relative flex justify-center text-xs uppercase tracking-widest font-bold">
+<span class="bg-surface-container-lowest px-4 text-outline">or continue with</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-3 bg-surface-container-high py-3 px-6 rounded-full font-label text-sm font-semibold text-on-primary-fixed-variant hover:bg-surface-container-highest transition-colors" type="button">
+<img alt="Google" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNKTho9DMwG7f6034xivqcahg7flgYW0Fkn88G2t8yxj-hZ5VJB09402D_lcWldtHhCCUEMlFzTlmvGPwVrSIm7Xvd0hqgT7XkKQENi7cR6_GG577Gg3NKpt-_INtb28rD7Atp7JadVMoB-YaTuE3Oqf9PRACGSI2TEAD-Al0iAw73MqrA_ZeI4ubnj6EXjvQk4l0ul8O5_TYpv1l8YK9ndHSO9mZIY1n_eoLjQSoHho2Ga6HF0hkm_pWaPjR6baRrJNyZUqQ029M"/>
+                            Google
+                        </button>
+<button class="flex items-center justify-center gap-3 bg-surface-container-high py-3 px-6 rounded-full font-label text-sm font-semibold text-on-primary-fixed-variant hover:bg-surface-container-highest transition-colors" type="button">
+<span class="material-symbols-outlined text-xl" data-icon="apple" style="font-variation-settings: 'FILL' 1;">ios</span>
+                            Apple
+                        </button>
+</div>
+</div>
+</form>
+<div class="mt-12 text-center">
+<p class="text-on-surface-variant">
+                    Don't have an account? 
+                    <a class="text-primary font-bold hover:underline ml-1" href="#">Sign up</a>
+</p>
+</div>
+</div>
+</main>
+<!-- Background Decorative Elements -->
+<div class="fixed top-0 right-0 -z-10 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
+<div class="fixed bottom-0 left-0 -z-10 w-[600px] h-[600px] bg-secondary-container/10 rounded-full blur-[120px] -translate-x-1/2 translate-y-1/2"></div>
+</body></html>

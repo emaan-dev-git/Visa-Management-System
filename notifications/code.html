@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notifications - The Global Concierge</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#eceef0",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#dae2ff",
+                        "primary-fixed": "#dae2ff",
+                        "on-secondary-container": "#415382",
+                        "on-primary-fixed": "#001848",
+                        "surface-bright": "#f7f9fb",
+                        "primary-fixed-dim": "#b2c5ff",
+                        "tertiary-fixed-dim": "#ffb59b",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#191c1e",
+                        "surface-dim": "#d8dadc",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2d3133",
+                        "on-tertiary-container": "#ffc6b2",
+                        "background": "#f7f9fb",
+                        "surface-container-high": "#e6e8ea",
+                        "surface": "#f7f9fb",
+                        "on-tertiary-fixed-variant": "#812800",
+                        "on-tertiary-fixed": "#380d00",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-surface-variant": "#434654",
+                        "surface-tint": "#0c56d0",
+                        "outline-variant": "#c3c6d6",
+                        "on-secondary-fixed": "#021945",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#b6c8fe",
+                        "secondary": "#4c5d8d",
+                        "outline": "#737685",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#c4d2ff",
+                        "tertiary-fixed": "#ffdbcf",
+                        "inverse-primary": "#b2c5ff",
+                        "on-primary": "#ffffff",
+                        "primary": "#003d9b",
+                        "primary-container": "#0052cc",
+                        "on-primary-fixed-variant": "#0040a2",
+                        "on-secondary-fixed-variant": "#344573",
+                        "on-background": "#191c1e",
+                        "tertiary-container": "#a33500",
+                        "surface-variant": "#e0e3e5",
+                        "inverse-on-surface": "#eff1f3",
+                        "tertiary": "#7b2600",
+                        "surface-container-low": "#f2f4f6",
+                        "secondary-fixed-dim": "#b4c5fb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-transition {
+            background-image: linear-gradient(to bottom, var(--tw-gradient-from), var(--tw-gradient-to));
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #003d9b 0%, #0052cc 100%);
+        }
+        .ambient-shadow {
+            box-shadow: 0 24px 32px -12px rgba(25, 28, 30, 0.06);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body antialiased">
+<!-- Shared TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 backdrop-blur-2xl dark:bg-slate-900/80 flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Professional portrait of a middle-aged man in a tailored navy suit with a neutral expression and soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhOQYg82RrhPqv7ZUb1M7KlPUmpu7_mZrGdQ3OaYNlluKht_9HJgJub_z19rtfmFO3Hs_Q1Kgs115T3C2u4eAsPwYWgLIpRFRzwm8_1cRBmfcnMcgs7qvWyHdGPoJ9D7Jjw1Q7SrDYzdkF8eP16-ZjPIUBZXoquipNu0V4_8y0L_4u__gAdJplJNvPwwMUpZzFfNw-nuV19igX_6UoJjiw8QCqT_zeAKnwPzMi0yzQ7zewzJmBd86eU9LE88F6QReqOCFeNZsL4Qo"/>
+</div>
+<span class="font-['Manrope'] font-extrabold text-blue-800 dark:text-blue-100 italic text-xl">The Global Concierge</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-blue-700 dark:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-900/30 transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto">
+<!-- Editorial Header Section -->
+<section class="mb-10">
+<span class="font-headline font-bold text-primary uppercase tracking-[0.2em] text-xs block mb-2">Updates &amp; Alerts</span>
+<h1 class="font-headline font-extrabold text-4xl text-on-surface tracking-tight leading-none">Notifications</h1>
+</section>
+<!-- High Priority / Action Required Bento Section -->
+<section class="mb-8">
+<div class="bg-tertiary-fixed rounded-3xl p-6 ambient-shadow relative overflow-hidden group">
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-tertiary" data-icon="warning" style="font-variation-settings: 'FILL' 1;">warning</span>
+<span class="font-headline font-bold text-tertiary text-sm">Action Required</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-tertiary-fixed mb-2">Missing Signature</h3>
+<p class="text-on-tertiary-fixed-variant leading-relaxed mb-6">Your Schengen Visa application for France requires a wet-ink signature on the supplementary Annex A form.</p>
+<button class="bg-tertiary text-white px-6 py-3 rounded-full font-label font-semibold text-sm hover:opacity-90 transition-opacity flex items-center gap-2">
+                        Upload Document
+                        <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<!-- Abstract background texture -->
+<div class="absolute top-0 right-0 -mr-12 -mt-12 w-48 h-48 bg-tertiary-container/10 rounded-full blur-3xl group-hover:scale-110 transition-transform duration-700"></div>
+</div>
+</section>
+<!-- Today's Timeline -->
+<section class="space-y-4 mb-10">
+<h2 class="font-headline font-bold text-on-surface-variant text-sm border-l-4 border-primary pl-3">Today</h2>
+<!-- Notification Item 1: Status Update -->
+<div class="bg-surface-container-lowest p-5 rounded-2xl flex gap-4 transition-all hover:translate-x-1 duration-300">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="description">description</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-headline font-bold text-on-surface">Application Approved</h4>
+<span class="text-xs font-medium text-outline">10:24 AM</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-3">Your Japanese Work Permit (COE) has been successfully issued by the Ministry of Foreign Affairs.</p>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-primary-fixed-dim/20 text-primary font-label text-[10px] font-bold rounded-full uppercase tracking-wider">Tokyo, JP</span>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant font-label text-[10px] font-bold rounded-full uppercase tracking-wider">Visa ID: 8829</span>
+</div>
+</div>
+</div>
+<!-- Notification Item 2: Appointment Reminder -->
+<div class="bg-surface-container-lowest p-5 rounded-2xl flex gap-4 transition-all hover:translate-x-1 duration-300">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="event">event</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-headline font-bold text-on-surface">Biometrics Appointment</h4>
+<span class="text-xs font-medium text-outline">8:00 AM</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">Reminder: Your appointment at the London VFS Global center is scheduled for tomorrow at 09:15 AM.</p>
+<div class="rounded-xl overflow-hidden mb-3 h-24 bg-surface-container relative">
+<img alt="Map snippet" class="w-full h-full object-cover" data-alt="Detailed minimalist digital map fragment showing city streets in light grey and blue with a pin on a modern office building" data-location="London" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQKobWixfquC8cvYRQdl3VfP5Cl3WBz7buV7gVcudslr8Aj_Cf7CeIgEV3jfAy3hqTjT2H99rPFWC8guS8qaKV4VF8fdYJbrE9yKliDwEVkJsuO2hauO75R4fkfWY4HvrfavaLByFTZpzbfYTMEfdHj37OAv5YO63q_aifu4wQEmSk2Dn9TJntyN7BQmdFLRtAAmfJSet89FYkWh0kjbV5uvqLaLYcruNX7uUGnK7ocHqP9nXbIp0z7dw7Drgj4IubQZmr-OI6Ex0"/>
+<div class="absolute inset-0 bg-primary/10"></div>
+</div>
+<button class="text-primary font-label font-bold text-xs flex items-center gap-1 hover:underline">
+                        Get Directions
+                        <span class="material-symbols-outlined text-xs" data-icon="open_in_new">open_in_new</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Earlier This Week -->
+<section class="space-y-4">
+<h2 class="font-headline font-bold text-on-surface-variant text-sm border-l-4 border-outline-variant pl-3">Yesterday</h2>
+<!-- Notification Item 3: Document Verification -->
+<div class="bg-surface-container-low/50 p-5 rounded-2xl flex gap-4 opacity-80">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-outline" data-icon="verified">verified</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-headline font-bold text-on-surface">Documents Verified</h4>
+<span class="text-xs font-medium text-outline">Yesterday</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">Your proof of accommodation and financial statements for the UAE Golden Visa have been verified.</p>
+</div>
+</div>
+<!-- Notification Item 4: System Message -->
+<div class="bg-surface-container-low/50 p-5 rounded-2xl flex gap-4 opacity-80">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-outline" data-icon="info">info</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-headline font-bold text-on-surface">Concierge Update</h4>
+<span class="text-xs font-medium text-outline">Yesterday</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">Julian, your personal diplomat agent has updated your itinerary for the Dubai business trip.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Shared BottomNavBar -->
+<nav class="fixed bottom-0 w-full rounded-t-[2rem] z-50 bg-white/90 backdrop-blur-xl dark:bg-slate-950/90 shadow-[0_-10px_40px_rgba(0,82,204,0.08)]">
+<div class="flex justify-around items-center px-4 py-3 w-full max-w-lg mx-auto mb-4">
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 py-2 px-5 group">
+<span class="material-symbols-outlined mb-1 group-hover:text-blue-600 transition-colors" data-icon="grid_view">grid_view</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Home</span>
+</div>
+<!-- Active State for Notifications (Tracking sub-intent) -->
+<div class="flex flex-col items-center justify-center bg-blue-700 text-white rounded-full py-2 px-5 transition-all duration-300 scale-110">
+<span class="material-symbols-outlined mb-1" data-icon="analytics" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Track</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 py-2 px-5 group">
+<span class="material-symbols-outlined mb-1 group-hover:text-blue-600 transition-colors" data-icon="description">description</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Docs</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 py-2 px-5 group">
+<span class="material-symbols-outlined mb-1 group-hover:text-blue-600 transition-colors" data-icon="person">person</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Profile</span>
+</div>
+</div>
+</nav>
+<!-- Sidebar Trigger (Invisible but accessible for UX completeness) -->
+<div class="fixed inset-0 bg-on-surface/20 backdrop-blur-sm z-[60] hidden" id="drawer-overlay"></div>
+<aside class="fixed left-0 top-0 z-[70] w-80 flex flex-col p-6 h-screen bg-slate-50 dark:bg-slate-900 rounded-r-3xl shadow-2xl shadow-blue-900/10 -translate-x-full transition-transform duration-300 ease-out" id="navigation-drawer">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-14 h-14 rounded-2xl overflow-hidden bg-primary-fixed">
+<img alt="Julian Montgomery" class="w-full h-full object-cover" data-alt="Professional portrait of a middle-aged man in a tailored navy suit with a neutral expression and soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYfjBi46GJV5NBG2jfwrP8c-VnqQ_EwxovA4nq_McRO4IO2X3LH7sTq_GfvahUh7Ku2iolMyK-TGsT4Sgz0L3VH-zTavZVt5vmdBPxyb0FwykHCrUWPexkd5ljd1Rr1AZ2aDb3KvugFqbqyFPs-FcXPLThgeIpMtt9cpOQU_KOwrKAJL9mPW19UKB4zOdsWdJdwvmF7oRbFW2iwaTkoTs-GWSHHTynwfdZwKTLlFrv7dH45asxP109CQRxMfUDVEADPOStD2smyZs"/>
+</div>
+<div>
+<h3 class="font-headline font-bold text-on-surface text-lg leading-tight">Julian Montgomery</h3>
+<p class="font-label text-xs font-bold text-primary uppercase tracking-widest">Premium Member</p>
+<p class="font-label text-[10px] text-outline uppercase">Verified Diplomat</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<div class="flex items-center gap-4 p-4 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-xl transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="translate">translate</span>
+<span class="font-headline font-medium text-lg">Language</span>
+</div>
+<div class="flex items-center gap-4 p-4 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-xl transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+<span class="font-headline font-medium text-lg">Support</span>
+</div>
+<div class="flex items-center gap-4 p-4 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-xl transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="gavel">gavel</span>
+<span class="font-headline font-medium text-lg">Legal</span>
+</div>
+<div class="flex items-center gap-4 p-4 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-xl transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-headline font-medium text-lg">Settings</span>
+</div>
+<div class="mt-auto pt-6 border-t border-outline-variant/20">
+<div class="flex items-center gap-4 p-4 text-error hover:bg-error-container/20 rounded-xl transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-headline font-medium text-lg">Logout</span>
+</div>
+</div>
+</nav>
+</aside>
+</body></html>

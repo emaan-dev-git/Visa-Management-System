@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Visa Application - The Global Concierge</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-dim": "#d8dadc",
+                      "on-primary-container": "#c4d2ff",
+                      "surface-container-low": "#f2f4f6",
+                      "tertiary-fixed-dim": "#ffb59b",
+                      "surface-variant": "#e0e3e5",
+                      "primary": "#003d9b",
+                      "on-tertiary-fixed": "#380d00",
+                      "on-tertiary-container": "#ffc6b2",
+                      "on-surface-variant": "#434654",
+                      "inverse-surface": "#2d3133",
+                      "surface": "#f7f9fb",
+                      "secondary-fixed-dim": "#b4c5fb",
+                      "secondary": "#4c5d8d",
+                      "on-secondary-fixed": "#021945",
+                      "primary-fixed": "#dae2ff",
+                      "surface-container-highest": "#e0e3e5",
+                      "on-secondary": "#ffffff",
+                      "outline": "#737685",
+                      "secondary-container": "#b6c8fe",
+                      "on-background": "#191c1e",
+                      "tertiary-fixed": "#ffdbcf",
+                      "on-surface": "#191c1e",
+                      "surface-tint": "#0c56d0",
+                      "on-secondary-fixed-variant": "#344573",
+                      "outline-variant": "#c3c6d6",
+                      "on-tertiary-fixed-variant": "#812800",
+                      "on-primary-fixed-variant": "#0040a2",
+                      "tertiary": "#7b2600",
+                      "error": "#ba1a1a",
+                      "surface-container-high": "#e6e8ea",
+                      "inverse-on-surface": "#eff1f3",
+                      "on-error-container": "#93000a",
+                      "background": "#f7f9fb",
+                      "on-secondary-container": "#415382",
+                      "on-tertiary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "inverse-primary": "#b2c5ff",
+                      "surface-bright": "#f7f9fb",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed-dim": "#b2c5ff",
+                      "on-error": "#ffffff",
+                      "secondary-fixed": "#dae2ff",
+                      "on-primary-fixed": "#001848",
+                      "primary-container": "#0052cc",
+                      "tertiary-container": "#a33500",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#eceef0"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-transition {
+            background: linear-gradient(to bottom, #f1f5f9, transparent);
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #003d9b 0%, #0052cc 100%);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+        input:focus, select:focus {
+            outline: none;
+            border-color: rgba(0, 61, 155, 0.3);
+            background-color: #ffffff !important;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 backdrop-blur-2xl flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-blue-50 transition-colors rounded-full active:scale-95 duration-150">
+<span class="material-symbols-outlined text-blue-700">arrow_back</span>
+</button>
+<h1 class="font-headline font-bold tracking-tight text-2xl text-blue-700">The Global Concierge</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex gap-6 mr-6">
+<span class="font-headline font-medium text-slate-500 hover:text-blue-700 cursor-pointer transition-colors">Destinations</span>
+<span class="font-headline font-medium text-slate-500 hover:text-blue-700 cursor-pointer transition-colors">Resources</span>
+<span class="font-headline font-medium text-slate-500 hover:text-blue-700 cursor-pointer transition-colors">Support</span>
+</div>
+<span class="material-symbols-outlined text-slate-500 cursor-pointer hover:bg-blue-50 p-2 rounded-full transition-colors" data-icon="notifications">notifications</span>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-fixed shadow-sm">
+<img alt="User Profile" data-alt="professional portrait of a middle-aged man in a navy suit with a clean office background and soft window lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDs4Az9Uc0DlNcbXNIqXNuIHbaGyk8Cw6HLkv4v-kaCkOVtZs5276thjPLnhrr_Zbwk5k-Jro8okhr9NYNfyD4RXPoX-aruNSdX2GuRjddtj4VDsaSu70SnRGVckitPJIxJXIx851keqxNaH1uyvOvpkljT0OrxJmnCmf8lbkgirKxD6e4LPWTkbgttVtFusH2xCAoLvMI1wBJr-kII5iu3QnUT8k7-KSR9BmRrslO3MEpN56bKeadUegja2SeQ0ePsT8rBa2MoKE"/>
+</div>
+</div>
+</header>
+<main class="pt-28 pb-16 px-6 max-w-6xl mx-auto">
+<!-- Hero Intro Section -->
+<div class="relative mb-12">
+<div class="max-w-2xl">
+<span class="text-primary font-bold tracking-widest uppercase text-xs mb-2 block">Visa Application Portal</span>
+<h2 class="font-headline text-5xl font-extrabold tracking-tight text-on-surface leading-tight mb-4">
+                    Begin Your <span class="text-primary italic">Global Journey</span>
+</h2>
+<p class="text-on-surface-variant text-lg max-w-lg leading-relaxed">
+                    Complete your documentation with diplomatic precision. Our concierge service ensures your transition across borders is seamless and dignified.
+                </p>
+</div>
+<!-- Decorative Element -->
+<div class="absolute -top-12 -right-4 w-64 h-64 bg-primary-fixed/20 blur-[100px] rounded-full -z-10"></div>
+</div>
+<!-- Form Layout - Bento Grid Style -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Primary Information -->
+<div class="lg:col-span-8 space-y-8">
+<div class="bg-surface-container-lowest rounded-[2rem] p-8 md:p-10 shadow-[0_10px_40px_rgba(0,82,204,0.04)]">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-10 h-10 bg-primary-container rounded-xl flex items-center justify-center text-white">
+<span class="material-symbols-outlined">person_outline</span>
+</div>
+<h3 class="font-headline text-xl font-bold">Personal Identification</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Full Name -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1">Full Name</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl px-4 py-4 text-on-surface placeholder:text-outline/60 transition-all" placeholder="As it appears on your passport" type="text"/>
+</div>
+<!-- CNIC / National ID -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1">CNIC / National ID</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl px-4 py-4 text-on-surface placeholder:text-outline/60 transition-all" placeholder="00000-0000000-0" type="text"/>
+</div>
+<!-- Passport Number -->
+<div class="md:col-span-2 space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1">Passport Number</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline/60">dock</span>
+<input class="w-full bg-surface-container-highest border-none rounded-xl pl-12 pr-4 py-4 text-on-surface placeholder:text-outline/60 transition-all" placeholder="Enter valid passport series" type="text"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Logistics & Selection -->
+<div class="bg-surface-container-lowest rounded-[2rem] p-8 md:p-10 shadow-[0_10px_40px_rgba(0,82,204,0.04)]">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-10 h-10 bg-secondary-container rounded-xl flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">travel_explore</span>
+</div>
+<h3 class="font-headline text-xl font-bold">Journey Details</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Country Selection -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1">Destination Country</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-highest border-none rounded-xl px-4 py-4 text-on-surface pr-10 focus:ring-0">
+<option disabled="" selected="" value="">Select destination</option>
+<option>United Kingdom</option>
+<option>United States</option>
+<option>Canada</option>
+<option>Germany</option>
+<option>Australia</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Visa Type -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1">Visa Category</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-highest border-none rounded-xl px-4 py-4 text-on-surface pr-10 focus:ring-0">
+<option disabled="" selected="" value="">Select type</option>
+<option>Student</option>
+<option>Work</option>
+<option>Visit</option>
+<option>Diplomatic</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Travel Date Field -->
+<div class="md:col-span-2 space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1">Estimated Travel Date</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline/60">calendar_month</span>
+<input class="w-full bg-surface-container-highest border-none rounded-xl pl-12 pr-4 py-4 text-on-surface placeholder:text-outline/60 transition-all focus:ring-0" type="date"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Document Upload & Summary -->
+<div class="lg:col-span-4 space-y-6">
+<!-- Document Upload Area -->
+<div class="bg-surface-container-lowest rounded-[2rem] p-8 shadow-[0_10px_40px_rgba(0,82,204,0.04)] flex flex-col h-full">
+<div class="flex items-center gap-3 mb-6">
+<div class="w-10 h-10 bg-tertiary-container rounded-xl flex items-center justify-center text-white">
+<span class="material-symbols-outlined">upload_file</span>
+</div>
+<h3 class="font-headline text-xl font-bold">Documentation</h3>
+</div>
+<div class="border-2 border-dashed border-outline-variant/30 rounded-2xl p-8 flex flex-col items-center justify-center text-center gap-4 hover:bg-slate-50 transition-colors cursor-pointer group grow mb-6">
+<div class="w-16 h-16 rounded-full bg-surface-container-low flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl">add_a_photo</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Upload Documents</p>
+<p class="text-sm text-outline">Passport, Photo &amp; Bank Statement (PDF/JPG)</p>
+</div>
+</div>
+<!-- Checklist -->
+<div class="space-y-4 mb-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-sm text-on-surface-variant">Passport Copy (First 2 pages)</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline-variant text-sm">radio_button_unchecked</span>
+<span class="text-sm text-on-surface-variant">Digital Photography (White background)</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline-variant text-sm">radio_button_unchecked</span>
+<span class="text-sm text-on-surface-variant">Proof of Sufficient Funds</span>
+</div>
+</div>
+<button class="signature-gradient w-full py-5 rounded-full text-white font-bold text-lg shadow-xl shadow-primary/20 flex items-center justify-center gap-3 hover:opacity-90 active:scale-95 transition-all">
+<span>Submit Application</span>
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+<!-- Info Card -->
+<div class="bg-primary-fixed rounded-[2rem] p-8 relative overflow-hidden">
+<div class="relative z-10">
+<h4 class="font-headline font-bold text-on-primary-fixed mb-2">Need Assistance?</h4>
+<p class="text-on-primary-fixed-variant text-sm mb-4">Our premium concierge staff is available 24/7 for document verification.</p>
+<button class="bg-white/20 backdrop-blur-md px-6 py-2 rounded-full text-on-primary-fixed text-sm font-bold border border-white/30">Connect Now</button>
+</div>
+<span class="material-symbols-outlined absolute -bottom-4 -right-4 text-9xl text-on-primary-fixed opacity-5 select-none" data-icon="support_agent">support_agent</span>
+</div>
+</div>
+</div>
+<!-- Footnote / Policy -->
+<div class="mt-12 text-center max-w-2xl mx-auto">
+<p class="text-xs text-outline leading-relaxed uppercase tracking-widest font-medium">
+                By submitting this form, you acknowledge that all provided data is true and subject to verification under international travel regulations. The Global Concierge maintains data privacy standards in accordance with diplomatic protocol.
+            </p>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low py-10 px-6">
+<div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="font-headline font-extrabold text-blue-800 italic text-xl">The Global Concierge</div>
+<div class="flex gap-8 text-sm font-medium text-slate-500">
+<span>Privacy Protocol</span>
+<span>Terms of Service</span>
+<span>Security Standards</span>
+</div>
+<div class="text-slate-400 text-xs">© 2024 Diplomatic Digital Group. All rights reserved.</div>
+</div>
+</footer>
+</body></html>

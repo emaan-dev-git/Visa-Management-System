@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Global Concierge - Home Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#d8dadc",
+                        "on-primary-container": "#c4d2ff",
+                        "surface-container-low": "#f2f4f6",
+                        "tertiary-fixed-dim": "#ffb59b",
+                        "surface-variant": "#e0e3e5",
+                        "primary": "#003d9b",
+                        "on-tertiary-fixed": "#380d00",
+                        "on-tertiary-container": "#ffc6b2",
+                        "on-surface-variant": "#434654",
+                        "inverse-surface": "#2d3133",
+                        "surface": "#f7f9fb",
+                        "secondary-fixed-dim": "#b4c5fb",
+                        "secondary": "#4c5d8d",
+                        "on-secondary-fixed": "#021945",
+                        "primary-fixed": "#dae2ff",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-secondary": "#ffffff",
+                        "outline": "#737685",
+                        "secondary-container": "#b6c8fe",
+                        "on-background": "#191c1e",
+                        "tertiary-fixed": "#ffdbcf",
+                        "on-surface": "#191c1e",
+                        "surface-tint": "#0c56d0",
+                        "on-secondary-fixed-variant": "#344573",
+                        "outline-variant": "#c3c6d6",
+                        "on-tertiary-fixed-variant": "#812800",
+                        "on-primary-fixed-variant": "#0040a2",
+                        "tertiary": "#7b2600",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#e6e8ea",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-error-container": "#93000a",
+                        "background": "#f7f9fb",
+                        "on-secondary-container": "#415382",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#b2c5ff",
+                        "surface-bright": "#f7f9fb",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#b2c5ff",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#dae2ff",
+                        "on-primary-fixed": "#001848",
+                        "primary-container": "#0052cc",
+                        "tertiary-container": "#a33500",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#eceef0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #003d9b 0%, #0052cc 100%);
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 backdrop-blur-2xl dark:bg-slate-900/80 flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="Close-up portrait of a professional man in a tailored suit against a soft blurred office background with natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWfGVCoIHT8u4WIXQ2Hw83MTO_ha0x9Lt5w_ZEuYlHvoGPfj1iqmimQapdHKhTJoxZB4fD-WDcVcDbIZq_TpUALxmMHsxsTfYQVSvRc9kl9OuxU32poRU1B5zaPjZclv-XSlj3_wgRujP84xW6CZ5icp7OjUiYUsCtNBxQP0fASoMZqU3Xqdnu-m0yQNkjU63EjZWlW-GQ6EiI-LUW0caR7VzRhxqopoawVKYCa_MpOq_N3U456rhoTILO1FrYeL6hB2DXUwNyhXI"/>
+</div>
+<span class="font-['Manrope'] font-extrabold text-blue-800 dark:text-blue-100 italic text-2xl tracking-tight">The Global Concierge</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="relative p-2 rounded-full hover:bg-blue-50 dark:hover:bg-blue-900/30 transition-colors text-blue-700 dark:text-blue-400 active:scale-95">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full border-2 border-slate-50"></span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto min-h-screen">
+<!-- Hero Section -->
+<section class="mb-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="max-w-2xl">
+<h1 class="font-headline font-extrabold text-4xl md:text-5xl text-on-surface tracking-tight mb-4 leading-tight">
+                    Welcome back, <br/><span class="text-primary italic">Julian Montgomery</span>
+</h1>
+<p class="text-on-surface-variant text-lg max-w-lg leading-relaxed">
+                    Your diplomatic status is currently <span class="text-primary font-semibold">Active</span>. Manage your global mobility and concierge services.
+                </p>
+</div>
+<div class="hidden md:block">
+<div class="bg-primary-fixed px-6 py-3 rounded-xl flex items-center gap-3">
+<span class="material-symbols-outlined text-on-primary-fixed-variant" data-icon="verified_user">verified_user</span>
+<span class="font-label font-bold text-on-primary-fixed-variant text-sm">VERIFIED DIPLOMAT</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Notifications Banner (New Feature Integration) -->
+<section class="mb-8">
+<div class="bg-primary/5 border border-primary/10 rounded-2xl p-4 flex items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="bg-primary/10 p-2 rounded-lg text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="campaign">campaign</span>
+</div>
+<p class="text-sm font-medium text-on-surface">You have 2 pending clearances and 1 upcoming appointment.</p>
+</div>
+<button class="text-primary font-bold text-xs hover:underline whitespace-nowrap">VIEW ALL</button>
+</div>
+</section>
+<!-- Main Actions Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Apply for Visa (Primary Card) -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-[1.5rem] p-8 relative overflow-hidden group shadow-[0_8px_30px_rgb(0,0,0,0.02)] transition-all duration-300 hover:shadow-[0_20px_50px_rgba(0,61,155,0.08)]">
+<div class="relative z-10 h-full flex flex-col justify-between">
+<div>
+<div class="signature-gradient w-14 h-14 rounded-2xl flex items-center justify-center text-white mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="public">public</span>
+</div>
+<h2 class="font-headline font-bold text-3xl text-on-surface mb-3">Apply for Visa</h2>
+<p class="text-on-surface-variant max-w-sm mb-8 leading-relaxed">
+                        Expedited diplomatic application process for over 180 global destinations.
+                    </p>
+</div>
+<button class="signature-gradient w-fit px-8 py-4 rounded-full text-white font-label font-bold tracking-wide shadow-lg shadow-blue-900/20 active:scale-95 transition-transform">
+                    START NEW APPLICATION
+                </button>
+</div>
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 group-hover:opacity-20 transition-opacity">
+<img alt="Abstract texture" class="w-full h-full object-cover" data-alt="Soft ethereal light reflecting off glass architectural surfaces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ8_vc28Me5qMzSciE9sEpRalYEVQo0yCOdAImtsAKtXBIMzX2Mj-Z9bZTIq1ekDS3GkBkaigzo261V4U3sMjve8CWpA2aFUgy9FyjIpU1hVH9hxK9XNjxqYFc895xk2dWBKYuxZZ7hu7GBd3FZneHRZ8ftzq1oeA0RtETS-05cfJFL8h7Uv73dPWjixwyqc2k-KpyLfrGWFtQdLCKNxweIGLatLG9F62pe8VwNS3jCis_DhpEyjQ9HaMcU5rr8QKLQX_EvyqHZZk"/>
+</div>
+</div>
+<!-- Track Application (Status Card) -->
+<div class="md:col-span-4 bg-primary text-white rounded-[1.5rem] p-8 shadow-[0_10px_40px_rgba(0,82,204,0.15)] flex flex-col justify-between hover:scale-[1.02] transition-transform cursor-pointer">
+<div>
+<div class="bg-white/20 w-12 h-12 rounded-xl flex items-center justify-center mb-6 backdrop-blur-md">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+</div>
+<h3 class="font-headline font-bold text-2xl mb-2">Track Application</h3>
+<p class="text-blue-100 text-sm leading-relaxed">Schengen Renewal: Under Review</p>
+</div>
+<div class="mt-8">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs font-bold uppercase tracking-widest opacity-80">Progress</span>
+<span class="text-xs font-bold">85%</span>
+</div>
+<div class="h-1.5 bg-white/20 rounded-full overflow-hidden">
+<div class="h-full bg-white w-[85%] rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Visa Types (New Feature) -->
+<div class="md:col-span-4 bg-surface-container-low rounded-[1.5rem] p-6 hover:bg-surface-container-high transition-colors cursor-pointer group border border-transparent hover:border-outline-variant/20">
+<div class="bg-surface-container-lowest w-12 h-12 rounded-xl flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="category">category</span>
+</div>
+<h3 class="font-headline font-bold text-xl text-on-surface mb-2">Visa Types</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                Explore diplomatic, official, tourism, and business visa categories.
+            </p>
+</div>
+<!-- Consultancy Services (New Feature) -->
+<div class="md:col-span-4 bg-surface-container-low rounded-[1.5rem] p-6 hover:bg-surface-container-high transition-colors cursor-pointer group border border-transparent hover:border-outline-variant/20">
+<div class="bg-surface-container-lowest w-12 h-12 rounded-xl flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="person_search">person_search</span>
+</div>
+<h3 class="font-headline font-bold text-xl text-on-surface mb-2">Consultancy</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                Professional guidance on complex travel regulations and legal protocols.
+            </p>
+</div>
+<!-- Book Appointment (New Feature) -->
+<div class="md:col-span-4 bg-surface-container-low rounded-[1.5rem] p-6 hover:bg-surface-container-high transition-colors cursor-pointer group border border-transparent hover:border-outline-variant/20">
+<div class="bg-surface-container-lowest w-12 h-12 rounded-xl flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+</div>
+<h3 class="font-headline font-bold text-xl text-on-surface mb-2">Book Appointment</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                Schedule biometric sessions or private consultations at our global hubs.
+            </p>
+</div>
+<!-- Required Documents -->
+<div class="md:col-span-6 bg-surface-container-low rounded-[1.5rem] p-8 flex items-start gap-6 hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="bg-surface-container-lowest p-4 rounded-2xl text-primary shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="description">description</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface mb-2">Required Documents</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed max-w-xs">
+                    Legal paperwork and digital certifications for your next transit.
+                </p>
+<div class="mt-4 flex gap-2">
+<div class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></div>
+<span class="text-xs font-bold text-tertiary-fixed-variant">Action Required</span>
+</div>
+</div>
+</div>
+<!-- Identity & Profile -->
+<div class="md:col-span-6 bg-surface-container-low rounded-[1.5rem] p-8 flex items-start gap-6 hover:bg-surface-container-high transition-colors cursor-pointer group">
+<div class="bg-surface-container-lowest p-4 rounded-2xl text-primary shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="person">person</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface mb-2">Identity &amp; Profile</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed max-w-xs">
+                    Manage diplomatic credentials and high-security account preferences.
+                </p>
+<div class="mt-4 flex items-center gap-1 text-primary font-bold text-xs">
+<span>MANAGE ACCOUNT</span>
+<span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary Section: Recent Activity / News -->
+<section class="mt-16">
+<div class="flex justify-between items-center mb-8">
+<h2 class="font-headline font-bold text-2xl tracking-tight">Global Briefing</h2>
+<button class="text-primary font-label font-bold text-sm hover:underline">VIEW ALL UPDATES</button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="flex flex-col">
+<div class="aspect-video rounded-[1.5rem] overflow-hidden mb-4">
+<img alt="Swiss landscape" class="w-full h-full object-cover" data-alt="Cinematic wide shot of snow-capped Swiss Alps" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxR5to-vGKthAyIo7LCAA8J-Ay8S-u_RhoCVe-Ccs2pLEfV28JmZzO59AunxvOWVNk-hFWM9hH1z8LVxQ8tTtvEqejD3rlQHAQKRZFWMRnOhYLQk8g2IV5e32IPWp-VWJQRTrcSwCorakzBq59ud7iYMwqgwVJQULosT_VA4v4YZ-GTjB5Anb5r6vVTbRy4cUSJxZSMv8mWlwSZ4nGqOwQh--KXu2Kbq3RAV1Cb3_sunviXnySKPA7_8mNnigWYZzg7Hpun5bOiok"/>
+</div>
+<span class="text-xs font-bold text-primary uppercase tracking-[0.2em] mb-2">New Policy</span>
+<h4 class="font-headline font-bold text-lg leading-tight mb-2">Switzerland expands E-Visa for Diplomats</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Process times for Swiss Federal visas reduced to 48 hours.</p>
+</div>
+<div class="flex flex-col">
+<div class="aspect-video rounded-[1.5rem] overflow-hidden mb-4">
+<img alt="Paris city" class="w-full h-full object-cover" data-alt="Sun-drenched cobblestone street in Paris" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALVYy5udRqNHnQ5XgAyPwUhXvaqwaFbhcsW6JFafJGpnwiFJyP9cLEEFBn3Vb2-MxinBhmyRduymJJmLH-2SYPd3MddtxXfdCNF8Pk7ZQqMtWAoL7OidLVitse4w3rnSJMe4QauytbZONAWtO9WdcPmbPiuhMYVh5tuINavFLTSibTTJNgj1UNrz7glWpwP5b4bYfuBQNI2xEkaUc9JjaWR1R7613Cj1XHxmiQDLdc57P8Xy5UrEbIz3FOOJFg_GpEbYASkGwXjpg"/>
+</div>
+<span class="text-xs font-bold text-primary uppercase tracking-[0.2em] mb-2">Alert</span>
+<h4 class="font-headline font-bold text-lg leading-tight mb-2">Enhanced biometric checks at CDG</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Updated iris scanning protocols at Terminal 2E starting next week.</p>
+</div>
+<div class="bg-surface-container p-8 rounded-[1.5rem] flex flex-col justify-center border-l-4 border-primary">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="help_outline">help_outline</span>
+<h4 class="font-headline font-bold text-xl mb-3">Need Assistance?</h4>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Our premium concierge support team is available 24/7 for urgent inquiries.</p>
+<button class="bg-surface-container-lowest text-primary px-6 py-3 rounded-full font-label font-bold text-xs border border-outline-variant/20 hover:bg-white transition-colors">
+                    CONTACT LIAISON
+                </button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full rounded-t-[2rem] z-50 bg-white/90 backdrop-blur-xl dark:bg-slate-950/90 shadow-[0_-10px_40px_rgba(0,82,204,0.08)] flex md:hidden">
+<div class="flex justify-around items-center px-4 py-3 w-full max-w-lg mx-auto mb-4">
+<a class="flex flex-col items-center justify-center bg-primary text-white rounded-full py-2 px-5 transition-all duration-300 scale-110" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 py-2 px-5 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Track</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 py-2 px-5 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Docs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 py-2 px-5 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Profile</span>
+</a>
+</div>
+</nav>
+<!-- FAB -->
+<button class="fixed right-6 bottom-10 md:bottom-12 z-[60] signature-gradient w-16 h-16 rounded-2xl flex items-center justify-center text-white shadow-2xl shadow-primary/40 hover:scale-105 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="chat_bubble">chat_bubble</span>
+</button>
+</body></html>
